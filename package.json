@@ -1,0 +1,70 @@
+{
+	"name": "ejs-pulse",
+	"displayName": "EJS Pulse",
+	"description": "Add snippets for Ejs and some colors for better visualization",
+	"version": "1.0.1",
+	"publisher": "SecureDev01",
+	"author": {
+		"name": "raj",
+		"email": "codewithevilxd@gmail.com"
+	},
+	"icon": "assets/logo.png",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/codewithevilxd/ejs-pulse"
+	},
+	"bugs": {
+		"url": "https://github.com/codewithevilxd/ejs-pulse/issues",
+		"email": "codewithevilxd@gmail.com"
+	},
+	"engines": {
+		"vscode": "^1.56.0"
+	},
+	"categories": [
+		"Programming Languages",
+		"Language Packs",
+		"Snippets",
+		"Visualization"
+	],
+	"keywords": [
+		"EJS",
+		"ejs",
+		"snippets",
+		"ejs snippets",
+		"ejs syntax highlighting",
+		"highlighting",
+		"highlight",
+		"ejs highlighting",
+		"syntax highlighting"
+	],
+	"contributes": {
+		"grammars": [
+			{
+				"scopeName": "text.html.ejs",
+				"path": "./syntaxes/ejs.json",
+				"injectTo": [
+					"text.html"
+				],
+				"embeddedLanguages": {
+					"meta.embedded.block.ejs": "ejs",
+					"meta.embedded.block.javascript": "source.js"
+				}
+			}
+		],
+		"snippets": [
+			{
+				"language": "html",
+				"path": "./snippets/snippets.json"
+			}
+		]
+	},
+	"scripts": {
+		"login": "vsce login codewithevilxd",
+		"patch": "vsce publish patch",
+		"minor": "vsce publish minor",
+		"major": "vsce publish major"
+	},
+	"dependencies": {
+		"vsce": "^1.95.0"
+	}
+}
